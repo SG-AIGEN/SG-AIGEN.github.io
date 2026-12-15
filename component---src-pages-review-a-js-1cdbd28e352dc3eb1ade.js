@@ -1,2 +1,0 @@
-"use strict";(self.webpackChunktest_conducir_buenos_aires=self.webpackChunktest_conducir_buenos_aires||[]).push([[162],{1725:function(e,t,n){n.r(t),n.d(t,{Head:function(){return s}});var r=n(7294),c=n(6106);t.default=()=>r.createElement(c.Z,{mode:"review",category:"A"});const s=(0,c.l)("review","A")}}]);
-//# sourceMappingURL=component---src-pages-review-a-js-1cdbd28e352dc3eb1ade.js.map

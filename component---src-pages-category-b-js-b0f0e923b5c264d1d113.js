@@ -1,2 +1,0 @@
-"use strict";(self.webpackChunktest_conducir_buenos_aires=self.webpackChunktest_conducir_buenos_aires||[]).push([[777],{5079:function(e,c,t){t.r(c),t.d(c,{Head:function(){return s}});var n=t(7294),r=t(5058);c.default=()=>n.createElement(r.Z,{mode:"practice",category:"B"});const s=(0,r.l)("practice","B")}}]);
-//# sourceMappingURL=component---src-pages-category-b-js-b0f0e923b5c264d1d113.js.map
